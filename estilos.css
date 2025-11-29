@@ -1,0 +1,239 @@
+/* SECCION MENU SUPERIOR */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: georgia;
+  font-size: 20px;
+}
+
+body {
+  background-color: rgb(22, 21, 21);
+}
+
+.header {
+  background-color: rgb(55, 52, 59);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 85px;
+  padding: 5px 10%;
+}
+
+.header .logo {
+    cursor: pointer;
+}
+
+.header .logo img {
+  height: 70px;
+  width: auto;
+  transition: all 0.2s
+}
+
+.header .logo img:hover {
+    transform: scale(1.1);
+}
+
+.header .nav-links {
+    list-style: none;
+}
+
+.header .nav-links li {
+    display: inline-block;
+    padding: 0 20px;
+}
+
+.header .nav-links a {
+    font-size: 700;
+    color: aliceblue;
+    text-decoration: none;
+}
+
+.header .nav-links li:hover {
+    transform: scale(1.1);
+}
+
+.header .nav-links li a:hover {
+    color: rgb(139, 25, 141);
+}
+
+.header .btn button {
+    font-weight: 600;
+    color: blueviolet;
+    padding: 7px 15px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease 0s;
+}
+.header .btn button:hover {
+    background-color: rgb(148, 20, 144);
+    color: rgb(248, 248, 248);
+    transform: scale(1.1);
+}
+
+/* SECCIÓN TEXTO + IMAGEN */
+.seccion {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 10%;
+  gap: 40px;
+  color: white;
+}
+
+.texto {
+  flex: 1;
+  font-size: 22px;
+  text-align: justify;
+}
+
+.media img {
+  width: 350px;
+  border-radius: 12px;
+}
+
+/* SECCIÓN VIDEO */
+
+.video-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.video-container iframe {
+  width: 90%;
+  max-width: 560px;
+  height: 315px;
+}
+
+/* Footer */
+.footer {
+  background-color: #1b1b1b;
+  color: white;
+  padding: 3rem 1rem;
+  font-family: georgia;
+  margin-top: 50px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: auto;
+  gap: 2rem;
+}
+
+.footer-col {
+  flex: 1;
+  min-width: 220px;
+}
+
+.footer-logo {
+  width: 150px;
+  margin-bottom: 1rem;
+}
+
+.footer-name {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.footer-copy {
+  font-size: 0.9rem;
+  opacity: 0.7;
+}
+
+.footer-title {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+
+/* Lista */
+.footer-list {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-list li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-list a {
+  color: white;
+  text-decoration: none;
+  opacity: 0.8;
+  transition: opacity 0.2s;
+}
+
+.footer-list a:hover {
+  opacity: 1;
+}
+
+/* Redes sociales */
+.footer-social {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.footer-social img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.footer-social img:hover {
+  transform: scale(1.1);
+  opacity: 0.8;
+}
+
+/* BOTÓN HAMBURGUESA (OCULTO EN PC) */
+.menu-toggle {
+  display: none;
+  font-size: 2.5rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: white;
+}
+
+/* MÓVILES */
+@media (max-width: 768px) {
+
+  /* Mostrar el botón hamburguesa */
+  .menu-toggle {
+    display: block;
+  }
+
+  /* Ocultar botón de registro en móviles */
+  .btn {
+    display: none;
+  }
+
+  /* Convertir menú horizontal a menú vertical */
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 85px;
+    left: 0;
+    width: 100%;
+    background-color: rgb(55, 52, 59);
+    flex-direction: column;
+    text-align: center;
+    padding: 15px 0;
+    gap: 20px;
+  }
+
+  .nav-links li {
+    display: block;
+    padding: 15px 0;
+    width: 100%;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+}
